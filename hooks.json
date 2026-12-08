@@ -1,0 +1,18 @@
+{
+  "session-titler-hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/session_start_hook.py",
+        "timeout": 3
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/stop_hook.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

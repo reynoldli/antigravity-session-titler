@@ -1,0 +1,17 @@
+{
+  "name": "session-titler",
+  "displayName": "Session Titler",
+  "description": "Automatically summarize and organize Antigravity session titles in `[Type] Core Task` format, with multi-language auto-detection, manual-edit locking, and `/tidy-sessions` batch cleanup.",
+  "version": "0.2.0",
+  "author": {
+    "name": "reynoldli",
+    "url": "https://github.com/reynoldli"
+  },
+  "homepage": "https://github.com/reynoldli/antigravity-session-titler",
+  "repository": "https://github.com/reynoldli/antigravity-session-titler",
+  "suggestedPrompts": [
+    "Organize my 20 most recent untagged sessions with /tidy-sessions",
+    "Re-summarize and update the current session title",
+    "整理最近 30 个未分类的 session 标题"
+  ]
+}
